@@ -1,0 +1,50 @@
+{
+    "name": "webopstechnologies/laravel-autopsy",
+    "description": "Forensic audit tool for Laravel applications - security, code quality, architecture, and performance.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Neeraj",
+            "email": "neeraj@youragency.com"
+        }
+    ],
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^10.0|^11.0",
+        "illuminate/console": "^10.0|^11.0",
+        "barryvdh/laravel-dompdf": "^2.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0",
+        "pestphp/pest": "^2.0",
+        "pestphp/pest-plugin-laravel": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "webopstechnologies\\LaravelAutopsy\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "webopstechnologies\\LaravelAutopsy\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "webopstechnologies\\LaravelAutopsy\\AutopsyServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "scripts": {
+        "test": "pest"
+    }
+}
