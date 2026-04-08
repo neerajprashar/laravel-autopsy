@@ -153,7 +153,7 @@ This creates direct business value:
 
 ## Contact
 
-Built by **Neeraj's agency** - we rescue and modernize Laravel applications.  
+Built by **WebOps Technologies** - we rescue and modernize Laravel applications.  
 Book a free audit ->
 
 ## License
